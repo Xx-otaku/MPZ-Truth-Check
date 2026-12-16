@@ -2,7 +2,7 @@
 
 一个面向 Codex 的通用事实审查 Skill。它以你指定的知识库为依据，逐条核对文章中的事实，整理证据，并生成供人工复核的报告。
 
-![事实核验报告界面示意图](assets/review-preview.jpg)
+![事实核验报告界面示意图](assets/review-preview-v2.jpg)
 
 *示意图基于真实界面制作，文章、知识库内容和身份信息已遮盖。界面会随具体任务和执行环境变化。*
 
@@ -40,4 +40,4 @@ Skill 先读取知识库并建立型号、属性、日期和规则等索引，�
 ## 目录
 
 - `mpz-truth-check/SKILL.md` — Skill 定义和核验交付规则。
-- `assets/review-preview.jpg` — 脱敏后的报告界面示意图。
+- `assets/review-preview-v2.jpg` — 脱敏后的报告界面示意图。
